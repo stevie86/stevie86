@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi there, I'm Stefan! 👋
 
-<!--
-**stevie86/stevie86** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Junior Platform Engineer & AI-Driven DevOps Enthusiast based in Lisbon.** I bridge the gap between System Administration and Modern Software Engineering. With 10+ years of experience in keeping servers alive ("Ops"), I now focus on building Developer Platforms that are secure, stable, and a joy to use ("DevEx").
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 Currently Working On
+
+- **HostelPulse** — A Next.js 16 / TypeScript SaaS platform for hostel management in Lisbon, optimized for "Volunteer-Proof" usability.
+- **Secure AI Architectures** — Researching Prompt Injection Defense and Guardrails to make LLM agents enterprise-ready.
+
+## 🌱 Currently Learning
+
+- Deep diving into **Golang** for Cloud Native Engineering.
+- Advanced **Playwright** patterns for E2E testing to ensure production stability.
+- Spec-Driven Development workflows with **AI Agents**.
+
+## 💬 My Engineering Philosophy
+
+> "If a workflow takes more than 5 clicks, automate it."
+>
+> "Security is not a feature, it's an architecture."
+
+## 🛠️ Tech Stack & Tools
+
+- **Languages & Frameworks:**
+- **Infrastructure & Ops:**
+- **Security & AI:**
+
+## 📈 GitHub Stats
+
+*(Optional: add GitHub stats cards or badges here)*
+
+## 📫 Connect with me
+
+- LinkedIn Profile <!-- Bitte deinen echten Link hier einfügen -->
+- **Email:** `stefan.pirker86@gmail.com`
