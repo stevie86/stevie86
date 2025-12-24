@@ -33,5 +33,5 @@
 
 ## 📫 Connect with me
 
-- LinkedIn Profile <!-- Bitte deinen echten Link hier einfügen -->
+- LinkedIn Profile https://www.linkedin.com/in/stefan-pirker-9632527b?utm_source=share&utm_campaign=share_via&utm_content=profile
 - **Email:** `stefan.pirker86@gmail.com`
